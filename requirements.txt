@@ -1,0 +1,11 @@
+# torch 는 GPU 드라이버에 맞는 CUDA 빌드를 먼저 설치 (README 참고)
+# 예) 드라이버 535 / CUDA 12.2: pip install torch==2.5.1 torchvision==0.20.1 --index-url https://download.pytorch.org/whl/cu121
+transformers==4.57.6
+accelerate>=1.0
+qwen-vl-utils==0.0.14
+opencv-python-headless
+numpy
+scipy
+shapely
+pillow
+av
